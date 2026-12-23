@@ -1,7 +1,10 @@
 +++
-date = '2026-12-19T15:27:38+09:00'
 title = 'BigInt 구현해보기 - 2'
+date = '2026-12-19T15:27:38+09:00'
+#dateFormat = "2006-01-02" # This value can be configured for per-post date formatting
 author = "KimTalmo"
+authorTwitter = "" #do not include @
+cover = ""
 tags = ["rust", "bigint"]
 keywords = ["rust", "bigint"]
 description = "`num-bigint`를 참고하여 BigInt 구현해보기"
@@ -12,7 +15,7 @@ hideComments = false
 
 # BigInt 구현기 - 2
 
-10진수 문자열을 BigInt로 만들기
+10진수 문자열을 BigUInt로 만들기
 
 ## 1. 설계
 

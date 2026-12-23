@@ -1,7 +1,10 @@
 +++
-date = '2026-12-18T15:04:15+09:00'
 title = 'BigInt 구현해보기 - 1'
+date = '2026-12-18T15:04:15+09:00'
+#dateFormat = "2006-01-02" # This value can be configured for per-post date formatting
 author = "KimTalmo"
+authorTwitter = "" #do not include @
+cover = ""
 tags = ["rust", "bigint"]
 keywords = ["rust", "bigint"]
 description = "`num-bigint`를 참고하여 BigInt 구현해보기"
